@@ -1,16 +1,21 @@
-## Hi there 👋
+**Hi, I'm Harikrishna.Y - The Developer 👋**
 
-<!--
-**harikrishna-glitch/harikrishna-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+***React.JS Developer*** — HTML • CSS • Bootstrap • JavaScript • React.JS 
 
-Here are some ideas to get you started:
+ 🔭 Current project: *My Protfolio* (HTML + CSS + Bootstrap)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+✅ I write tests with pytest and use GitHub Actions (CI)
+
+🌱 Learning: caching, async, system design basics
+
+🌐 Portfolio/LinkedIn:   / www.linkedin.com/in/harikrishna88979  • 📫 harikrishnayanamalamanda7809@gmail.com
+
+**Develop**
+
+HTML, CSS, JavaScript, React, MySQL, Git, GitHub Actions
+
+**Projects (Pinned below)**
+
+1. MY Protfolio – HTML, CSS, Bootstrap
+2. Digital Date and Time – HTML  + CSS + JavaScript
+3. ToDo List – HTML + CSS  + Bootstrap + JavaScript + React
