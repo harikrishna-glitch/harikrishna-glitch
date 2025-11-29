@@ -19,3 +19,4 @@ HTML, CSS, JavaScript, React, MySQL, Git, GitHub Actions
 1. MY Protfolio – HTML, CSS, Bootstrap
 2. Digital Date and Time – HTML  + CSS + JavaScript
 3. ToDo List – HTML + CSS  + Bootstrap + JavaScript + React
+4. Calculator - HTMl + CSS + Bootstrap + JavaScript
